@@ -11,7 +11,7 @@ import controller.Carro;
 public class Principal {
 
 	public static void main(String[] args) {
-		System.out.println("GENTLEMAN, START YOUR ENGINES!\n");
+		System.out.println("GENTLEMEN, START YOUR ENGINES!\n");
 
 		int permissoes = 5;
 		Semaphore semaforo = new Semaphore(permissoes);
